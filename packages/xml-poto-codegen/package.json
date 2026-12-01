@@ -56,17 +56,17 @@
 		"compile": "tsc --noEmit"
 	},
 	"dependencies": {
-		"commander": "^15.0.0",
+		"commander": "^15.1.0",
 		"jiti": "^2.7.0"
 	},
 	"devDependencies": {
 		"@cerios/xml-poto": "2.7.0",
-		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "5.0.5",
+		"@types/node": "^26.6.11",
+		"@vitest/coverage-v8": "5.1.2",
 		"esbuild": "^0.28.2",
-		"tsdown": "^0.23.3",
+		"tsdown": "^0.23.7",
 		"typescript": "^7.0.2",
-		"vitest": "^5.0.5"
+		"vitest": "^5.1.2"
 	},
 	"peerDependencies": {
 		"@cerios/xml-poto": "^2.5.0"
